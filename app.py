@@ -41,7 +41,7 @@ def get_standings():
 @app.get("/api/news")
 def get_news():
     # LOOK HERE! Replace the text below with your actual NewsAPI key inside the quotes
-    NEWS_API_KEY = "PASTE_YOUR_NEWS_API_KEY_HERE" 
+    NEWS_API_KEY = "bfadfe239ea2418ab7050290fca85eea" 
     
     url = f"[https://newsapi.org/v2/everything?q=Formula+1&language=en&sortBy=publishedAt&apiKey=](https://newsapi.org/v2/everything?q=Formula+1&language=en&sortBy=publishedAt&apiKey=){NEWS_API_KEY}"
     res = requests.get(url).json()
